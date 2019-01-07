@@ -1,5 +1,3 @@
-# Proceso de gestión de incidencias
-
 Este documento presenta un protocolo de actuación tanto para incidencias como para peticiones de cambios. La gestión de incidencias será llevada acabado con Github, en la pestaña *[Issues](https://github.com/decide-europa-cabina/decide-europa-cabina/issues)* del repositorio [decide-europa-cabina](https://github.com/decide-europa-cabina/decide-europa-cabina).
 
 ## Incidencia
